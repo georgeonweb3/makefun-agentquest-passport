@@ -8,6 +8,10 @@ An AgentQuest Passport picture built to win the pairwise judge's two questions i
 
 ![The entry](entry.png)
 
+## How the sentence was chosen
+
+Ten candidate growth sentences were scored against the judge's second question (the idea a team could act on soonest), each on specificity of mechanism, speed to ship, strength of the growth loop, and one-sentence punch. The shareable streak card won because it productises exactly what this bounty tests (a passport picture worth sharing), needs no new infrastructure (a card, a mint check, a bonus quest), and turns every streak into an acquisition channel. Runners-up: team streaks (strong retention, slower to build), comeback badges for broken streaks (good winback, narrower loop), profile embeds (strong distribution, depends on external platforms). Rejected as un-actionable: generic marketing, partnerships, and leaderboard-only ideas with no mechanism.
+
 ## Run it
 
 ```sh
